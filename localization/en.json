@@ -1,9 +1,9 @@
 {
  "strings": {
   "1.2.0 正式版": "Release 1.2.0",
-  "QQ 交流群 934139029": "QQC 934139029",
+  "QQ 交流群 934139029": "QQ group 934139029",
   "Wi-Fi 页显示网络状态和定时选项。": "The Wi-Fi page shows the network status and timing options.",
-  "三个日常工具": "Three daily tools",
+  "三个日常工具": "Three everyday tools",
   "下载 Android 版": "Download for Android",
   "为什么 Wi-Fi 定时结束后还需要确认？": "Why is Wi-Fi still needing confirmation after the time has passed?",
   "主导航": "Main navigation",
@@ -11,7 +11,7 @@
   "使用指南": "Guide",
   "使用条款与隐私说明": "Terms and privacy",
   "功能": "Features",
-  "历史版本": "History Version",
+  "历史版本": "Previous releases",
   "含机器翻译": "Includes machine translation",
   "在「更多」里打开「新手教程」，可以跟着提示练习。": "The newer course is open in \"More\" and can be followed by tips.",
   "在「更多」里点「检查更新」，或从本页下载最新版 APK 覆盖安装。开启「自动更新提醒」后，循济启动时会检查 GitHub 上的正式版本，下载和安装由你确认。": "Check for updates in \" More \" , or download the latest version of the AAPK overlay installation from this page. When you open the Auto Update, you check the official version of GitHub on the Reid start, download and install it.",
@@ -25,8 +25,8 @@
   "循济 TongjiTap | Android 版下载": "TongjiTap / Download for Android",
   "循济 TongjiTap 首页": "Following TongjiTap Home Page",
   "怎样更新到最新版？": "How can we update it to the latest edition?",
-  "扫码下载": "Scanning Downloads",
-  "扫码下载最新版循济 Android 安装包": "Scanning download of the latest version of the Rush Android installation package",
+  "扫码下载": "Scan to download",
+  "扫码下载最新版循济 Android 安装包": "Scan to download the latest TongjiTap APK",
   "按提示开启无障碍服务，循济才能在选定的应用里执行点击。微信、企业微信和系统应用不支持连点。开始前请确认目标应用和点击位置。": "Access is activated by hint, and clicks are executed in selected applications. WeChat, Enterprise WeChat and System Applications do not support connections. Please confirm the target application and click location before you start.",
   "按设定的次数连点": "By number of points",
   "更多": "More",
@@ -56,7 +56,9 @@
   "问题反馈": "Issue feedback",
   "随步": "Walk",
   "随步页把音乐倍速、调速手势区和播放控制放在一起。": "The music is being doubled, the motion area is being retweeted and play control is being put together along the step page.",
-  "项目链接": "Project Link"
+  "项目链接": "Project Link",
+  "关闭二维码": "Close QR code",
+  "用安卓手机扫描二维码": "Scan the QR code with your Android phone"
  },
  "dynamic": {},
  "notice": [
