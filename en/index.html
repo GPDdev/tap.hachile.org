@@ -1,0 +1,150 @@
+<!doctype html>
+<html data-edition="en" lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8ff">
+  <meta name="description" content="Repeats the click in the specified application, setting a time limit for Wi-Fi, or sliding to re-engineer the music. Downloads an official version of TongjiTap 1.2.0, which looks at the Android application interface and guides.">
+  <meta property="og:title" content="循济 TongjiTap 1.2.0">
+  <meta property="og:description" content="连点、Wi-Fi 定时、随步音乐调速。适用于 Android 8.0 及以上版本。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tap.hachile.org/en/">
+  <meta property="og:image" content="https://tap.hachile.org/assets/tongjitap-1.2.0.png">
+  <link rel="canonical" href="https://tap.hachile.org/en/">
+  <link rel="icon" type="image/png" href="/assets/tongjitap-1.2.0.png">
+  <link rel="stylesheet" href="/style.css?v=1.2.0">
+  <title>TongjiTap / Download for Android</title>
+<!--languages:start--><link rel="alternate" hreflang="zh-Hans" href="https://tap.hachile.org/">
+<link rel="alternate" hreflang="zh-Hant" href="https://tap.hachile.org/fz/">
+<link rel="alternate" hreflang="en" href="https://tap.hachile.org/en/">
+<link rel="alternate" hreflang="ja" href="https://tap.hachile.org/ja/">
+<link rel="alternate" hreflang="ko" href="https://tap.hachile.org/ko/">
+<link rel="alternate" hreflang="de" href="https://tap.hachile.org/de/">
+<link rel="alternate" hreflang="fr" href="https://tap.hachile.org/fr/">
+<link rel="alternate" hreflang="it" href="https://tap.hachile.org/it/"><link rel="stylesheet" href="/languages/campus.css"><script defer src="/languages/campus.js"></script><!--languages:end--></head>
+<body><!--languages:start--><div class="campus-language-bar" translate="no"><small>Includes machine translation <a id="source-edition" href="/">View original</a></small><a href="/en/terms.html">Terms and privacy</a><select id="campus-language" aria-label="Language"><option value="zh" lang="zh-Hans">简体中文</option><option value="fz" lang="zh-Hant">繁體中文</option><option value="en" lang="en" selected>English</option><option value="ja" lang="ja">日本語</option><option value="ko" lang="ko">한국어</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="it" lang="it">Italiano</option></select></div><!--languages:end-->
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <div class="wrap mast-inner">
+      <a class="brand" href="./" aria-label="Following TongjiTap Home Page">
+        <img src="/assets/tongjitap-1.2.0.png" width="40" height="40" alt="">
+        <span lang="en">TongjiTap</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#features">Features</a>
+        <a href="#guide">Guide</a>
+        <a class="source" href="https://github.com/GPDdev/TongjiTap">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-inner">
+        <div class="intro">
+          <a class="version" href="https://github.com/GPDdev/TongjiTap/releases/tag/v1.2.0">Release 1.2.0 <span aria-hidden="true">/</span> Update Notes <span aria-hidden="true">↗</span></a>
+          <h1 id="title">TongjiTap<span lang="en">TongjiTap</span></h1>
+          <p class="lead">Auto tap, Wi-Fi timer and playback speed</p>
+          <p class="summary">Choose where to tap. Set a timer for <span>Wi-Fi</span> or slow down music for practice.</p>
+          <div class="actions">
+            <a class="download" href="https://github.com/GPDdev/TongjiTap/releases/latest/download/tongjitap.apk">
+              <span class="download-icon" aria-hidden="true"></span>Download for Android
+            </a>
+            <button class="scan" type="button" popovertarget="qr">
+              <span class="qr-icon" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Scanning Downloads
+            </button>
+            <div id="qr" popover>
+              <button class="close" type="button" popovertarget="qr" popovertargetaction="hide" aria-label="关闭二维码">×</button>
+              <img src="/assets/download-qr.png" width="240" height="240" alt="Scanning download of the latest version of the Rush Android installation package">
+              <p>用安卓手机扫描二维码</p>
+            </div>
+          </div>
+          <p class="install-note">Applicable to Android 8.0 and above <a href="https://github.com/GPDdev/TongjiTap/releases">History Version <span aria-hidden="true">↗</span></a></p>
+        </div>
+
+        <fieldset class="preview">
+          <legend class="sr-only">Select an application interface to preview</legend>
+          <input class="sr-only screen-choice" type="radio" name="screen" id="screen-tap" checked>
+          <input class="sr-only screen-choice" type="radio" name="screen" id="screen-wifi">
+          <input class="sr-only screen-choice" type="radio" name="screen" id="screen-stride">
+          <input class="sr-only screen-choice" type="radio" name="screen" id="screen-more">
+          <div class="switcher">
+            <label for="screen-tap"><span class="glyph tap" aria-hidden="true"></span>Auto tap</label>
+            <label for="screen-wifi"><span class="glyph wifi" aria-hidden="true"><i></i></span>Wi-Fi</label>
+            <label for="screen-stride"><span class="glyph wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>Walk</label>
+            <label for="screen-more"><span class="glyph more" aria-hidden="true"></span>More</label>
+          </div>
+          <div class="device">
+            <a class="shot-tap" href="/assets/tap-1.2.0.png" aria-label="View original interface"><img src="/assets/tap-1.2.0.png" width="1080" height="1920" alt="Select the application on the page to set the position, spacing and number of hits." fetchpriority="high"></a>
+            <a class="shot-wifi" href="/assets/wifi-1.2.0.png" aria-label="View original Wi-Fi interface diagram"><img src="/assets/wifi-1.2.0.png" width="1080" height="1920" alt="The Wi-Fi page shows the network status and timing options."></a>
+            <a class="shot-stride" href="/assets/stride-1.2.0.png" aria-label="View original step-by-step interface"><img src="/assets/stride-1.2.0.png" width="1080" height="1920" alt="The music is being doubled, the motion area is being retweeted and play control is being put together along the step page."></a>
+            <a class="shot-more" href="/assets/more-1.2.0.png" aria-label="View more original interfaces"><img src="/assets/more-1.2.0.png" width="1080" height="1920" alt="More pages provide versions, updates of reminders, language and theme settings."></a>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <section id="features" class="features wrap" aria-labelledby="features-title">
+      <h2 id="features-title">Three daily tools</h2>
+      <div class="feature-grid">
+        <article>
+          <div class="feature-icon"><span class="glyph tap" aria-hidden="true"></span></div>
+          <h3>By number of points</h3>
+          <p>Select the application from the stop-chart or suspension window point, and also enter the coordinates. When the intervals and times are set, the manual start, the mission or application away from the target automatically stops.</p>
+        </article>
+        <article>
+          <div class="feature-icon"><span class="glyph wifi" aria-hidden="true"><i></i></span></div>
+          <h3>Set a time frame for Wi-Fi</h3>
+          <p>Select to open or close Wi-Fi, set a countdown of 1 minute to 2 hours. Android 8 and 9 will switch automatically, Android 10 and above require a little reminder confirmation.</p>
+        </article>
+        <article>
+          <div class="feature-icon"><span class="glyph wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></div>
+          <h3>We'll re-spac the music</h3>
+          <p>Imports a local audio or web-friendly public list of songs. Press the speed drive slide or point drop button, finely and 0.05 times each time. The song can be slow down and the sound can be kept high.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div class="wrap guide-inner">
+        <div>
+          <h2 id="guide-title">Guide</h2>
+          <p class="guide-intro">The newer course is open in &quot;More&quot; and can be followed by tips.</p>
+          <a class="text-link" href="https://github.com/GPDdev/TongjiTap#readme">View Project Documents <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>What are the rights of the company?</summary>
+            <p>Access is activated by hint, and clicks are executed in selected applications. WeChat, Enterprise WeChat and System Applications do not support connections. Please confirm the target application and click location before you start.</p>
+          </details>
+          <details>
+            <summary>Why is Wi-Fi still needing confirmation after the time has passed?</summary>
+            <p>From Android 10, normal applications cannot be directly switched to Wi-Fi. Allows a back-up notification, a clock-in-end reminder, to open the system panel for operation. The power saving settings may delay the alarm.</p>
+          </details>
+          <details>
+            <summary>How do you import the list and slow down the music?</summary>
+            <p>In the &quot;Step Up&quot; point, add music and paste web-enabled cloud-opening list links. Press the speed drive slide when playing. The &quot;Standing the sound when the speed is changed&quot; is used in the &quot;Turn-up Settings&quot; to slow down the singing. Some online tracks are not available due to authorization or regional restrictions.</p>
+          </details>
+          <details>
+            <summary>How can we update it to the latest edition?</summary>
+            <p>Check for updates in &quot; More &quot; , or download the latest version of the AAPK overlay installation from this page. When you open the Auto Update, you check the official version of GitHub on the Reid start, download and install it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <div class="signature">
+      <a class="brand" href="./"><img src="/assets/tongjitap-1.2.0.png" width="34" height="34" alt=""><span lang="en">TongjiTap</span></a>
+      <p>QQC 934139029</p>
+    </div>
+    <nav aria-label="Project Link">
+      <a href="terms.html">Terms and privacy</a>
+      <a href="https://github.com/GPDdev/TongjiTap/issues">Issue feedback</a>
+
+    </nav>
+  </footer>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
+</body>
+</html>
